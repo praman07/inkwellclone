@@ -1,0 +1,33 @@
+@import 'tailwindcss';
+
+/* ── Dark mode: activated by `.dark` class on <html> ── */
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: #005bb5;
+  --color-primary-hover: #004a94;
+  --color-teal: #059669;
+  --color-teal-hover: #047857;
+}
+
+/* Light mode base */
+body {
+  background-color: #f9fafb;
+  color: #111827;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Dark mode base */
+html.dark body {
+  background-color: #09090b;
+  color: #f4f4f5;
+}
+
+::selection {
+  background-color: rgba(0, 91, 181, 0.25);
+  color: #005bb5;
+}
